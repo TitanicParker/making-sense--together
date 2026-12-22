@@ -1,5 +1,7 @@
 # Making Sense Together
 
+Part of the [shared reservoir of Fiche Ceathar and its associated works](https://github.com/TitanicParker/fiche-ceathar/blob/main/RESERVOIR.md).
+
 **Making Sense Together** is a philosophical inquiry into how something becomes intelligible enough, at a particular scale and for a live matter, that inquiry or action can continue. The book now opens with a Chapter Zero and closes with an Afterword around 37 numbered chapters.
 
 The project combines literary scenes, a three-question method of discernment, a 54-coordinate formal field, and a digital reference environment. The minimal phenomenon and the exact taxonomy require different kinds of evidence. Prelinguistic and nonhuman cases provide substantial evidence for the basic situated architecture; the exact 6 × 3 × 3 morphology remains subject to testing.
